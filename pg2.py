@@ -3,4 +3,4 @@ text = input("Enter string: ")
 if text == text[::-1]:
     print("Palindrome")
 else:
-    print("Not Palindrome")
+    print("Not Palindrome")exta line exam 2
